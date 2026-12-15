@@ -24,10 +24,6 @@ Manter o backlog versionado no repositório (skills `pbl-*`) e usar o Plane só 
 | — | `pbl-split` | 2 itens | novos workitems (um com `parent`) |
 | — | remoção | `.removed-items/` | `Cancelled` |
 
-## Estado atual
-- Projeto Plane limpo: sem itens, ciclos, módulos ou labels de demonstração. Mantidos os 5 estados padrão (Backlog, Todo, In Progress, Done, Cancelled).
-- `product-backlog/` ainda não existe; é criado pela primeira skill (`pbl-kickoff` ou `pbl-add`).
-
 ## Limitações conhecidas
 - As ferramentas do pi (`create_backlog_item`, `/pbl-view`, `/pbl-metrics`) não existem aqui; o agente cria os arquivos manualmente.
 - Edições feitas só no Plane (estado, título) são revertidas na próxima sincronização, pois os arquivos vencem.
