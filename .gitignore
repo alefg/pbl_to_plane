@@ -1,0 +1,7 @@
+# Configuração local de cada pessoa (projeto Plane)
+.env
+.env.*
+!.env.example
+
+# Opcional por ambiente
+pbl.config.json

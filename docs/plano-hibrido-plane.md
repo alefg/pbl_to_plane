@@ -10,7 +10,7 @@ Manter o backlog versionado no repositório (skills `pbl-*`) e usar o Plane só 
 4. **Chave de ligação:** `external_source="pbl"` + `external_id=<slug>` no workitem.
 
 ## Onde está a instrução
-`AGENTS.md` na raiz (genérico; o projeto Plane fica em `pbl.config.json`) (carregado em todo chat). Escolhido em vez de skill porque a regra precisa valer sempre, e skills só carregam sob demanda.
+`AGENTS.md` na raiz (genérico; o projeto Plane de cada pessoa fica em `.env`, fora do Git) (carregado em todo chat). Escolhido em vez de skill porque a regra precisa valer sempre, e skills só carregam sob demanda.
 
 ## Ciclo de vida de um item
 

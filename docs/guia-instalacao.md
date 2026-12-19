@@ -33,18 +33,24 @@ Peça ao agente, ou crie manualmente no Plane:
 - mantenha os 5 estados padrão: Backlog, Todo, In Progress, Done, Cancelled;
 - uma label chamada `refinando`.
 
-### 3. Configurar `pbl.config.json`
+### 3. Configurar o `.env` (local, nunca versionado)
 
-Na raiz do repositório:
+O projeto Plane é configuração de cada pessoa. Copie o modelo e preencha:
 
-```json
-{
-  "planeProjectId": "<uuid do projeto>",
-  "planeIdentifier": "ABC"
-}
+```bash
+cp /tmp/pbl_to_plane/.env.example .env
 ```
 
-Se o arquivo não existir, o agente lista os projetos do Plane, propõe um e grava a escolha. Para não usar o Plane, use `{ "plane": false }`.
+```
+PBL_PLANE_PROJECT_ID=<uuid do projeto>
+PBL_PLANE_IDENTIFIER=ABC
+```
+
+Garanta que o `.env` está no `.gitignore` (copie o `.gitignore` do kit ou acrescente a linha `.env`).
+
+Se o `.env` não existir ou faltar o ID, o agente avisa que não conseguiu acessar o Plane, pede as informações que faltam, lista os projetos para você escolher e grava a escolha no `.env`. Para não usar o Plane, defina `PBL_PLANE=false`.
+
+O `pbl.config.json` é opcional e serve só para opções das skills (`testCommand`, `blogPath`, `domainGlossary`, `designManifest`).
 
 ### 4. Criar o backlog
 

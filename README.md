@@ -16,7 +16,7 @@ O fluxo é de mão única: **arquivos → Plane**. A regra completa está em [AG
 
 ```
 AGENTS.md                  regras carregadas em todo chat (sincronização com o Plane)
-pbl.config.json            projeto Plane (planeProjectId, planeIdentifier)
+.env                       projeto Plane de cada pessoa (local, fora do Git; modelo em .env.example)
 .agents/skills/pbl-*/      skills do fluxo de backlog
 scripts/pbl-index.js       gera product-backlog/.index.md
 docs/                      plano e guia de instalação
