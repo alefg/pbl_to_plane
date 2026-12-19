@@ -19,7 +19,7 @@ AGENTS.md                  regras carregadas em todo chat (sincronização com o
 .env                       projeto Plane de cada pessoa (local, fora do Git; modelo em .env.example)
 .agents/skills/pbl-*/      skills do fluxo de backlog
 scripts/pbl-index.js       gera product-backlog/.index.md
-docs/                      plano e guia de instalação
+docs/                      plano, guia de instalação e diagnósticos datados
 product-backlog/
   0010-slug/               um item = uma pasta (o prefixo define a prioridade)
   done/                    itens concluídos
@@ -56,7 +56,7 @@ O estado é inferido dos arquivos presentes na pasta do item:
 | `/pbl-split` | Dividir um item grande em dois (Hamburger Method) |
 | `/pbl-implement` | Ponte do refinamento para o código (esqueleto de testes) |
 | `/pbl-done` | Concluir um item conferindo a Definition of Done |
-| `/pbl-diagnose` | Diagnosticar a saúde do backlog |
+| `/pbl-diagnose` | Diagnosticar saúde do backlog, consistência com o Plane e exportar relatório em `docs/diagnosticos/` |
 
 Para reconciliar tudo com o Plane, peça ao agente: **"sincronizar plane"** (os arquivos vencem).
 

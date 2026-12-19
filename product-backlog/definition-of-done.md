@@ -13,7 +13,7 @@ O incremento está pronto quando:
 
 O projeto só é considerado concluído quando existir a documentação final:
 
-- [ ] `README.md` descreve o propósito, a estrutura e o ciclo de vida dos itens
-- [ ] `docs/guia-instalacao.md` permite que outra pessoa replique a configuração a partir do GitHub
-- [ ] Os passos de construção dos itens em `done/` estão refletidos nessa documentação
-- [ ] Não há menção a projetos específicos nas skills, regras ou documentos
+- [x] `README.md` descreve o propósito, a estrutura e o ciclo de vida dos itens
+- [x] `docs/guia-instalacao.md` permite que outra pessoa replique a configuração a partir do GitHub
+- [x] Os passos de construção dos itens em `done/` estão refletidos nessa documentação
+- [x] Não há menção a projetos específicos nas skills, regras ou documentos
